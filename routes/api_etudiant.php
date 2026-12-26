@@ -1,4 +1,7 @@
 <?php
 use App\Http\Controllers\EtudiantController;
+use Illuminate\Support\Facades\Route;
 
-Route::apiResource('etudiants', EtudiantController::class)->except('store');
+Route::middleware('admin')->group(function () {
+    Route::apiResource('etudiants', EtudiantController::class)->except('store');
+});
