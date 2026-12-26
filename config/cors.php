@@ -19,7 +19,11 @@ return [
 
     'allowed_methods' => ['*'],
 
-    'allowed_origins' => ['*'],
+    'allowed_origins' => [
+    'http://localhost:4200',
+    'http://192.168.1.65:4200',
+    'https://valve-angular.vercel.app',
+],
 
     'allowed_origins_patterns' => [],
 
